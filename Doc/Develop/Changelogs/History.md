@@ -4,6 +4,16 @@ All conceptual changes and design refinements for **Level Does Something** are r
 
 ---
 
+## [1.0.12+A-26.1.2 / 1.0.11+26.2 / 1.0.11+26.3] - 2026-12-02
+### Fixed
+- **`[BL-LDS-008]` Client Class Annotations (`@Environment(EnvType.CLIENT)`) & Static Mixin Refmap Hygiene**:
+  - **Added `@Environment(EnvType.CLIENT)` & GPLv3 Headers**: Annotated `ClientPacketListenerMixin` (`26.1.2`, `26.2`, `26.3`) and `ClothConfigScreenHelper` (`26.1.2`) with `@Environment(EnvType.CLIENT)` and single-line `// Copyright (C) 2026 Dasik (Rifaditya) | GNU GPLv3` headers, and added `@Environment(EnvType.CLIENT)` to `YaclScreenHelper` and `ModMenuIntegration` (`26.2`, `26.3`) for 3-anchor parity (`ClientPacketListenerMixin` sound pitch math, `PlayerMixin`, and `26.1.2` Cloth Config left strictly untouched).
+  - **Static Empty Refmap & Parchment Alignment**: Added `src/main/resources/level-does-something-refmap.json` (`{"mappings": {}, "data": {}}`) across all 3 anchors (`[ERR-20261030-002]`) and aligned `v26.3/gradle.properties` `parchment_minecraft_version=26.3`.
+  - **Pillar 5 Regression Tests**: Added `testRefmapIntegrity()` and bytecode `.class` inspection `testClientClassesOutsideClientPackageCarryEnvironmentAnnotation()` (`RuntimeInvisibleAnnotations`, because `@Environment` uses `RetentionPolicy.CLASS`) to `SidednessContractTest` across all 3 anchors.
+  - **Verification**: Passed `12/12` (`26.1.2`), `8/8` (`26.2` via ephemeral `[ERR-20261126-001]` LWJGL init-script), and `8/8` (`26.3`) clean builds/tests; `code_auditor.py` reported `0` CRITICAL across all 3 anchors (`--check-profiles` exit `0`); 4-point SHA256 JAR parity verified (`c8dd5ca`, `1dc0ddf`).
+
+---
+
 ## [1.0.11+A-26.1.2] - 2026-12-01
 ### Fixed
 - **`[BL-LDS-007]` Optional Cloth Config Screen Factory Guard (`MC 26.1.2` `1.0.11+A-26.1.2`)**:
