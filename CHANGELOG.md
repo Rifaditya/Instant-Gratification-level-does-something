@@ -1,5 +1,10 @@
 # Changelog: Instant Gratification — Level Does Something (MC 26.1.2)
 
+## [1.0.11+A-26.1.2] - 2026-12-01
+
+### Fixed
+- Guarded the optional Cloth Config ModMenu screen factory so players running ModMenu without Cloth Config installed no longer crash when opening the ModMenu screen.
+
 ## [1.0.10+A-26.1.2] - 2026-11-27
 
 ### Fixed
