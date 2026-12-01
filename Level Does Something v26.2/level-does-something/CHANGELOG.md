@@ -1,5 +1,11 @@
 # Changelog: Instant Gratification — Level Does Something (MC 26.2)
 
+## [1.0.11+26.2] - 2026-12-02
+
+### Fixed
+- Annotated client-only config screen and sound mixin classes as client-side to guarantee dedicated server safety.
+- Bundled a static mixin reference map so release JARs load cleanly without missing-refmap warnings in server or client logs.
+
 ## [1.0.10+26.2] - 2026-11-27
 
 ### Fixed

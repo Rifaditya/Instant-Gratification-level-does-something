@@ -1,6 +1,8 @@
 // Copyright (C) 2026 Dasik (Rifaditya) | GNU GPLv3
 package net.instantgratification.leveldoessomething;
 
+import com.google.gson.JsonObject;
+import com.google.gson.JsonParser;
 import org.junit.jupiter.api.DisplayName;
 import org.junit.jupiter.api.Test;
 
@@ -79,6 +81,56 @@ public class SidednessContractTest {
         String commonSection = content.substring(mixinsIdx, clientIdx);
         assertFalse(commonSection.contains("ClientPacketListenerMixin"),
                 "ClientPacketListenerMixin must not be registered in common mixins array");
+    }
+
+    @Test
+    @DisplayName("Pillar 5: Declared Mixin Refmap Exists and Is Valid JSON")
+    void testRefmapIntegrity() throws IOException {
+        Path mixinsJsonPath = Paths.get("src", "main", "resources", "level-does-something.mixins.json");
+        assertTrue(Files.exists(mixinsJsonPath), "level-does-something.mixins.json must exist");
+
+        JsonObject mixinsObj = JsonParser.parseString(Files.readString(mixinsJsonPath, StandardCharsets.UTF_8))
+                .getAsJsonObject();
+        assertTrue(mixinsObj.has("refmap"), "mixins.json must declare a refmap field");
+
+        String refmapName = mixinsObj.get("refmap").getAsString();
+        assertFalse(refmapName.isBlank(), "Declared refmap filename must not be blank");
+
+        Path refmapFile = Paths.get("src", "main", "resources", refmapName);
+        assertTrue(Files.exists(refmapFile), "Declared refmap missing from src/main/resources: " + refmapName);
+
+        JsonObject refmapObj = JsonParser.parseString(Files.readString(refmapFile, StandardCharsets.UTF_8))
+                .getAsJsonObject();
+        assertTrue(refmapObj.has("mappings") && refmapObj.get("mappings").isJsonObject(),
+                "Static refmap must contain a 'mappings' JSON object");
+        assertTrue(refmapObj.has("data") && refmapObj.get("data").isJsonObject(),
+                "Static refmap must contain a 'data' JSON object");
+    }
+
+    @Test
+    @DisplayName("Pillar 5: Client Classes Outside client/ Carry @Environment(EnvType.CLIENT) Bytecode")
+    void testClientClassesOutsideClientPackageCarryEnvironmentAnnotation() throws IOException {
+        Path baseClassesDir = Paths.get("build", "classes", "java", "main",
+                "net", "instantgratification", "leveldoessomething");
+        assertTrue(Files.isDirectory(baseClassesDir), "Compiled package directory must exist: " + baseClassesDir);
+
+        List<String> clientClassRelPaths = List.of(
+                "mixin/ClientPacketListenerMixin.class",
+                "config/YaclScreenHelper.class",
+                "config/ModMenuIntegration.class"
+        );
+
+        for (String relPath : clientClassRelPaths) {
+            Path classFile = baseClassesDir.resolve(relPath);
+            assertTrue(Files.exists(classFile), "Expected compiled client class missing: " + classFile);
+            String rawBytes = new String(Files.readAllBytes(classFile), StandardCharsets.ISO_8859_1);
+            assertTrue(rawBytes.contains("RuntimeInvisibleAnnotations"),
+                    relPath + " must retain CLASS-level RuntimeInvisibleAnnotations in bytecode");
+            assertTrue(rawBytes.contains("Lnet/fabricmc/api/Environment;"),
+                    relPath + " must carry @Environment annotation in bytecode");
+            assertTrue(rawBytes.contains("Lnet/fabricmc/api/EnvType;") && rawBytes.contains("CLIENT"),
+                    relPath + " must specify EnvType.CLIENT in bytecode");
+        }
     }
 
     private static boolean isClientScopedClass(String relPath) {

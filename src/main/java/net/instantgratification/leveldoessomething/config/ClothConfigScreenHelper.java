@@ -1,15 +1,15 @@
-/*
- * Standard Core v2.1
- * Verified against: ConfigBuilder.java (Cloth Config 15+)
- */
+// Copyright (C) 2026 Dasik (Rifaditya) | GNU GPLv3
 package net.instantgratification.leveldoessomething.config;
 
 import me.shedaniel.clothconfig2.api.ConfigBuilder;
 import me.shedaniel.clothconfig2.api.ConfigCategory;
 import me.shedaniel.clothconfig2.api.ConfigEntryBuilder;
+import net.fabricmc.api.EnvType;
+import net.fabricmc.api.Environment;
 import net.minecraft.client.gui.screens.Screen;
 import net.minecraft.network.chat.Component;
 
+@Environment(EnvType.CLIENT)
 public class ClothConfigScreenHelper {
     public static Screen createConfigScreen(Screen parent) {
         LevelDoesSomethingConfig config = LevelDoesSomethingConfig.get();
