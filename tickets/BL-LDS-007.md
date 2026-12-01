@@ -4,7 +4,7 @@
 - **Category**: `[BUGFIX]`
 - **Priority**: `[HIGH]`
 - **Scope**: `MC 26.1.2 (Root)` (`26.2` and `26.3` already safe via `GuiHelper.getOptionalYaclFactory`)
-- **Status**: `📌 DEFERRED`
+- **Status**: `✅ RESOLVED` (`1.0.11+A-26.1.2`, commit `8e12f37`)
 - **Target Repository / Root**: `Instant Gratification Collection/Level Does Something`
 - **Discovered By**: Stage 1 `/code-auditor` Mode 1 Baseline Audit (`BL-LDS-006` pipeline)
 - **Grilling Status**: `✅ PASSED` (Verified against live `ModMenuIntegration.java` and `fabric.mod.json` in root `26.1.2` vs `v26.2`/`v26.3`)
@@ -22,9 +22,9 @@
    - ❌ Do not modify `v26.2` or `v26.3` `ModMenuIntegration.java` (already guarded via `GuiHelper.getOptionalYaclFactory`).
    - ❌ Do not alter `LevelDoesSomethingConfig` JSON schema or field names.
 4. **✅ Definition of Done (Binary Verification Checklist)**:
-   - [ ] `ModMenuIntegration.java` in root `26.1.2` guards `cloth-config` with `FabricLoader.getInstance().isModLoaded("cloth-config")`.
-   - [ ] Automated test simulates `ModMenuIntegration` invocation without `cloth-config` loaded (zero `NoClassDefFoundError`).
-   - [ ] `./gradlew.bat test build --no-daemon --console=plain` passes on `26.1.2` with `0` Suite 1–13 findings.
+   - [x] `ModMenuIntegration.java` in root `26.1.2` guards `cloth-config` with `FabricLoader.getInstance().isModLoaded("cloth-config")` (plus `"cloth-config2"` alias, null/exception safety, and `LinkageError` fallback).
+   - [x] Automated test simulates `ModMenuIntegration` invocation without `cloth-config` loaded (zero `NoClassDefFoundError` across 4 tests in `config/ModMenuIntegrationTest.java`).
+   - [x] `./gradlew.bat test build --no-daemon --console=plain` passes on `26.1.2` (`10/10` tests); `code_auditor.py` reports `0` findings on touched files and `0` new findings across Suites 1–13 (pre-existing Suite 2/Suite 4 items remain isolated to `./BL-LDS-008.md` per Single-Ticket Release Law).
 
 ---
 

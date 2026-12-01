@@ -4,6 +4,14 @@ All conceptual changes and design refinements for **Level Does Something** are r
 
 ---
 
+## [1.0.11+A-26.1.2] - 2026-12-01
+### Fixed
+- **`[BL-LDS-007]` Optional Cloth Config Screen Factory Guard (`MC 26.1.2` `1.0.11+A-26.1.2`)**:
+  - **Guarded `ModMenuIntegration`**: Added `@Environment(EnvType.CLIENT)`, single-line GPLv3 header, exception/null-safe `isClothConfigLoaded()` (`"cloth-config"` / `"cloth-config2"`), and lazy `resolveConfigScreenFactory(boolean, Supplier<ConfigScreenFactory<?>>)` catching `LinkageError | RuntimeException` so ModMenu without Cloth Config returns `parent -> null` with zero `NoClassDefFoundError` (`v26.2` and `v26.3` already safe via `GuiHelper.getOptionalYaclFactory`).
+  - **Verification**: Added `testImplementation` ModMenu and 4 JUnit 5 tests in `config/ModMenuIntegrationTest` (direct headless, custom blocking `ClassLoader` rejecting `me.shedaniel.*` & `ClothConfigScreenHelper`, dual-polarity + `LinkageError` shield, and bytecode constant-pool check). Passed `10/10` JUnit tests (`8e12f37`), `0` findings on touched files, `--check-profiles` clean, and byte-identical 4-point JAR distribution (`cc8a890`).
+
+---
+
 ## [1.0.10] - 2026-11-27
 ### Fixed
 - **`[BL-LDS-006]` Vanilla-Client Compatibility & Dual-Delivery Aura Sync (`MC 26.1.2` `1.0.10+A-26.1.2`, `MC 26.2` `1.0.10+26.2`, `MC 26.3` `1.0.10+26.3`)**:

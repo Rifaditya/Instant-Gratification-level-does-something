@@ -1,8 +1,8 @@
 # 🎛️ Master Release Queue: Instant Gratification — Level Does Something
 
 > **Mod Project Master Ground-Truth Document**  
-> *Last Synchronized: 2026-11-27*  
-> **Modrinth ID**: *Unregistered* | **CurseForge ID**: *Unregistered* | **Lead SemVer**: `1.0.10`
+> *Last Synchronized: 2026-12-01*  
+> **Modrinth ID**: *Unregistered* | **CurseForge ID**: *Unregistered* | **Lead SemVer**: `1.0.11 (26.1.2 patch) / 1.0.10 (26.2, 26.3)`
 
 ---
 
@@ -12,7 +12,7 @@
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | **MC 26.3** | Modern Lead | *(Unreleased)* | `1.0.4+26.3` .. `1.0.10+26.3` | 🚀 **Ready for Release** | Queued oldest-first (`1.0.4+26.3`..`1.0.9+26.3`); latest `[BL-LDS-006]` Dual-Delivery aura sync & vanilla-client compat (`1.0.10+26.3`). |
 | **MC 26.2** | Modern Standard | *(Unreleased)* | `1.0.5+26.2` .. `1.0.10+26.2` | 🚀 **Ready for Release** | Queued oldest-first (`1.0.5+26.2`..`1.0.9+26.2`); latest `[BL-LDS-006]` Dual-Delivery aura sync & vanilla-client compat (`1.0.10+26.2`). |
-| **MC 26.1.2** | Modern Baseline | *(Unreleased)* | `1.0.4+A-26.1.2`, `1.0.10+A-26.1.2` | 🚀 **Ready for Release** | Queued oldest-first (`1.0.4+A-26.1.2`); latest `[BL-LDS-006]` Dual-Delivery aura sync & vanilla-client compat (`1.0.10+A-26.1.2`). |
+| **MC 26.1.2** | Modern Baseline | *(Unreleased)* | `1.0.4+A-26.1.2`, `1.0.10+A-26.1.2`, `1.0.11+A-26.1.2` | 🚀 **Ready for Release** | Queued oldest-first (`1.0.4+A-26.1.2`, `1.0.10+A-26.1.2`); latest `[BL-LDS-007]` optional Cloth Config `ModMenuIntegration` guard (`1.0.11+A-26.1.2`). |
 
 ---
 
