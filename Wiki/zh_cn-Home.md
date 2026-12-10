@@ -54,7 +54,7 @@
 
 ---
 
-## ⚖️ 开源协议与署名
+## ⚖️ 授权协议与署名
 * **作者**: **Dasik (Rifaditya)**
 * **许可证**: [Dasik Source-on-Request License (DSRL v1.0)](https://rifaditya.github.io/DSRL/license.html)
 * **源代码**: [GitHub 仓库](https://github.com/Rifaditya/Instant-Gratification-level-does-something)
