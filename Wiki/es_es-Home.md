@@ -52,5 +52,5 @@ Mantener niveles de experiencia otorga bonificaciones pasivas constantes a 5 atr
 
 ## ⚖️ Licencia y Atribución
 * **Autor**: **Dasik (Rifaditya)**
-* **Licencia**: **GNU General Public License v3.0 (GPLv3)**
+* **Licencia**: [Dasik Source-on-Request License (DSRL v1.0)](https://rifaditya.github.io/DSRL/license.html)
 * **Repositorio**: [GitHub](https://github.com/Rifaditya/Instant-Gratification-level-does-something)

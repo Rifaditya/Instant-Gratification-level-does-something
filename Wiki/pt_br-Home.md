@@ -52,5 +52,5 @@ Manter seus níveis de experiência concede melhorias passivas a 5 atributos:
 
 ## ⚖️ Licença e Autoria
 * **Desenvolvedor**: **Dasik (Rifaditya)**
-* **Licença**: **GNU General Public License v3.0 (GPLv3)**
+* **Licença**: [Dasik Source-on-Request License (DSRL v1.0)](https://rifaditya.github.io/DSRL/license.html)
 * **Código Fonte**: [Repositório GitHub](https://github.com/Rifaditya/Instant-Gratification-level-does-something)

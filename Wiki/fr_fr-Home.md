@@ -52,5 +52,5 @@ Conserver des niveaux d'expérience augmente 5 attributs majeurs :
 
 ## ⚖️ Licence et Attribution
 * **Développeur** : **Dasik (Rifaditya)**
-* **Licence** : **GNU General Public License v3.0 (GPLv3)**
+* **Licence** : [Dasik Source-on-Request License (DSRL v1.0)](https://rifaditya.github.io/DSRL/license.html)
 * **Dépôt** : [GitHub](https://github.com/Rifaditya/Instant-Gratification-level-does-something)

@@ -52,5 +52,5 @@
 
 ## ⚖️ 開源協議與署名
 * **作者**: **Dasik (Rifaditya)**
-* **授權條款**: **GNU General Public License v3.0 (GPLv3)**
+* **授權條款**: [Dasik Source-on-Request License (DSRL v1.0)](https://rifaditya.github.io/DSRL/license.html)
 * **源代碼**: [GitHub 倉庫](https://github.com/Rifaditya/Instant-Gratification-level-does-something)

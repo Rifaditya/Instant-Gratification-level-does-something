@@ -86,5 +86,5 @@ Holding experience grants continuous, passive bonuses to five core player attrib
 ## ⚖️ Project License & Attribution
 
 - **Lead Developer**: **Dasik (Rifaditya)**
-- **License**: **GNU General Public License v3.0 (GPLv3)**
+- **License**: [Dasik Source-on-Request License (DSRL v1.0)](https://rifaditya.github.io/DSRL/license.html)
 - **Repository**: [Instant-Gratification-level-does-something](https://github.com/Rifaditya/Instant-Gratification-level-does-something)

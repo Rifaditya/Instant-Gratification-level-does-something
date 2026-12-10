@@ -46,7 +46,7 @@ Accumulating raw experience levels grants permanent passive attribute boosts, an
 
 ## ⚖️ Lizenz & Mitwirkende
 * **Developer**: **Dasik (Rifaditya)**
-* **License**: **GNU General Public License v3.0 (GPLv3)**
+* **License**: [Dasik Source-on-Request License (DSRL v1.0)](https://rifaditya.github.io/DSRL/license.html)
 * **Repository**: [Instant-Gratification-level-does-something](https://github.com/Rifaditya/Instant-Gratification-level-does-something)
 
 > 📌 **Haftungsausschluss zur Repository-Quelle**: Diese Wiki-Dokumentation spiegelt den **aktuellen Quellcode-Zustand im Repository** wider, der möglicherweise die neuesten unveröffentlichten Commits oder in Entwicklung befindliche Funktionen vor den öffentlichen Versionen auf CurseForge und Modrinth enthält.

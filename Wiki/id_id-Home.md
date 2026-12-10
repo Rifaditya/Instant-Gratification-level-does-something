@@ -52,5 +52,5 @@ Menyimpan level pengalaman memberikan peningkatan pasif berkelanjutan ke 5 atrib
 
 ## ⚖️ Lisensi & Hak Cipta
 * **Pengembang**: **Dasik (Rifaditya)**
-* **Lisensi**: **GNU General Public License v3.0 (GPLv3)**
+* **Lisensi**: [Dasik Source-on-Request License (DSRL v1.0)](https://rifaditya.github.io/DSRL/license.html)
 * **Repositori**: [GitHub](https://github.com/Rifaditya/Instant-Gratification-level-does-something)

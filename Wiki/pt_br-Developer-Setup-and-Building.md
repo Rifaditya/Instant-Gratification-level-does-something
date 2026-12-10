@@ -45,7 +45,7 @@ cd "Level Does Something v26.3/level-does-something"
 
 ## ⚖️ Licença e Créditos
 * **Developer**: **Dasik (Rifaditya)**
-* **License**: **GNU General Public License v3.0 (GPLv3)**
+* **License**: [Dasik Source-on-Request License (DSRL v1.0)](https://rifaditya.github.io/DSRL/license.html)
 * **Repository**: [Instant-Gratification-level-does-something](https://github.com/Rifaditya/Instant-Gratification-level-does-something)
 
 > 📌 **Aviso Legal da Fonte do Repositório**: Esta documentação wiki reflete o **estado atual do código-fonte no repositório**, podendo incluir os commits mais recentes não lançados ou recursos em desenvolvimento antes dos lançamentos públicos no CurseForge e Modrinth.

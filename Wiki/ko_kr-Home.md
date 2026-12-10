@@ -52,5 +52,5 @@
 
 ## ⚖️ 라이선스 및 크레딧
 * **개발자**: **Dasik (Rifaditya)**
-* **라이선스**: **GNU General Public License v3.0 (GPLv3)**
+* **라이선스**: [Dasik Source-on-Request License (DSRL v1.0)](https://rifaditya.github.io/DSRL/license.html)
 * **소스 코드**: [GitHub 저장소](https://github.com/Rifaditya/Instant-Gratification-level-does-something)
