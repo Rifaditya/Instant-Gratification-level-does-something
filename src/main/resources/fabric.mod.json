@@ -1,7 +1,7 @@
 {
     "schemaVersion": 1,
     "id": "leveldoessomething",
-    "version": "1.0.9+26.3",
+    "version": "${version}",
     "name": "Level Does Something",
     "description": "Rewards players for accumulating experience levels by granting passive attribute boosts and ambient visual/sound feedback.",
     "authors": [
@@ -12,7 +12,7 @@
         "homepage": "https://github.com/Rifaditya/Instant-Gratification-level-does-something",
         "sources": "https://github.com/Rifaditya/Instant-Gratification-level-does-something"
     },
-    "license": "GPL-3.0-or-later",
+    "license": "DSRL-1.0",
     "icon": "assets/leveldoessomething/icon.png",
     "environment": "*",
     "entrypoints": {
@@ -32,7 +32,7 @@
     "depends": {
         "fabricloader": ">=0.19.5",
         "minecraft": ">=26.3-",
-        "dasik-library": ">=1.9.0",
+        "dasik-library": ">=1.9.2",
         "java": ">=25"
     },
     "suggests": {
@@ -46,6 +46,10 @@
                 "modmenu.donate": "https://ko-fi.com/dasikigaijin",
                 "modmenu.kofi": "https://ko-fi.com/dasikigaijin"
             }
+        },
+        "modrinth": {
+            "projectId": "level-does-something",
+            "slug": "level-does-something"
         }
     }
 }
